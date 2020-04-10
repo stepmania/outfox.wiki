@@ -56,3 +56,48 @@ Versions:
 * HoldBodyAnimationIsVivid
 * HoldBottomCapAnimationIsVivid
 * HoldTailAnimationIsVivid
+
+### `###NoteColorTextureCoordOffset#`
+Here we set the x or y offset for the subbeat colours, If we have a file thats 1x8, So thats 1 sprite in width and 8 sprites in height, We can tell the game that from 0 to 1 what the offset is for the colours, So we got 8, So for example we set it to `TapNoteNoteColorTextureCoordSpacingY=.125`, Which will make it so every sprite is offsetted by .125 which is 1/8 for TapNote.
+
+Versions:
+* TapNoteNoteColorTextureCoordSpacingX
+* TapNoteNoteColorTextureCoordSpacingY
+* TapMineNoteColorTextureCoordSpacingX
+* TapMineNoteColorTextureCoordSpacingY
+* TapLiftNoteColorTextureCoordSpacingX
+* TapLiftNoteColorTextureCoordSpacingY
+* TapFakeNoteColorTextureCoordSpacingX
+* TapFakeNoteColorTextureCoordSpacingY
+* HoldHeadNoteColorTextureCoordSpacingX
+* HoldHeadNoteColorTextureCoordSpacingY
+* HoldTopCapNoteColorTextureCoordSpacingX
+* HoldTopCapNoteColorTextureCoordSpacingY
+* HoldBodyNoteColorTextureCoordSpacingX
+* HoldBodyNoteColorTextureCoordSpacingY
+* HoldBottomCapNoteColorTextureCoordSpacingX
+* HoldBottomCapNoteColorTextureCoordSpacingY
+* HoldTailNoteColorTextureCoordSpacingX
+* HoldTailNoteColorTextureCoordSpacingY
+
+### `###AdditionTextureCoordOffset#`
+Same as above but for AdditionalNote's, Like if we got a 2x8 where the second row is additional arrows, We can use this metrics to define it like `TapNoteAdditionTextureCoordOffsetX=0.5`
+
+* TapNoteAdditionTextureCoordOffsetX
+* TapNoteAdditionTextureCoordOffsetY
+* TapMineAdditionTextureCoordOffsetX
+* TapMineAdditionTextureCoordOffsetY
+* TapLiftAdditionTextureCoordOffsetX
+* TapLiftAdditionTextureCoordOffsetY
+* TapFakeAdditionTextureCoordOffsetX
+* TapFakeAdditionTextureCoordOffsetY
+* HoldHeadAdditionTextureCoordOffsetX
+* HoldHeadAdditionTextureCoordOffsetY
+* HoldTopCapAdditionTextureCoordOffsetX
+* HoldTopCapAdditionTextureCoordOffsetY
+* HoldBodyAdditionTextureCoordOffsetX
+* HoldBodyAdditionTextureCoordOffsetY
+* HoldBottomCapAdditionTextureCoordOffsetX
+* HoldBottomCapAdditionTextureCoordOffsetY
+* HoldTailAdditionTextureCoordOffsetX
+* HoldTailAdditionTextureCoordOffsetY
