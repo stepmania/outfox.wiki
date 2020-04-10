@@ -151,3 +151,20 @@ Set the offset of the botton of the body, Its the same as above but for the Bott
 ### HoldLetGoGrayPercent
 The percentage at which the hold diffuses, It's from 1 to 0, 1 Being totally dark.
 
+### HoldHeadIsAboveWavyParts
+Make it so the HoldHead draws above the HoldBody.
+
+### HoldTailIsAboveWavyParts
+Make it so the HoldTail is above the HoldBody.
+
+### FlipHeadAndTailWhenReverse
+When this is set to 1, It will put the hold head at the bottom of the Hold (The start of the body) on reverse.
+
+### FlipHoldBodyWhenReverse
+This will flip the BottomCap,TopCap and Body around when we play on reverse.
+
+### TopHoldAnchorWhenReverse
+Change the Anchor draw order when reverse.
+
+### HoldActiveIsAddLayer
+Add an extra layer when Hold is Active.
