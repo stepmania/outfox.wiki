@@ -83,6 +83,7 @@ Versions:
 ### `###AdditionTextureCoordOffset#`
 Same as above but for AdditionalNote's, Like if we got a 2x8 where the second row is additional arrows, We can use this metrics to define it like `TapNoteAdditionTextureCoordOffsetX=0.5`
 
+Versions
 * TapNoteAdditionTextureCoordOffsetX
 * TapNoteAdditionTextureCoordOffsetY
 * TapMineAdditionTextureCoordOffsetX
@@ -101,3 +102,52 @@ Same as above but for AdditionalNote's, Like if we got a 2x8 where the second ro
 * HoldBottomCapAdditionTextureCoordOffsetY
 * HoldTailAdditionTextureCoordOffsetX
 * HoldTailAdditionTextureCoordOffsetY
+
+### `###NoteColorCount`
+The amount of colours enabled for subbeats, In sm5 its set to 8, If you want it to support 192nd's like sm3.9, Set it to `TapNoteNoteColorCount=9`
+
+Versions:
+* TapNoteNoteColorCount
+* TapMineNoteColorCount
+* TapLiftNoteColorCount
+* TapFakeNoteColorCount
+* HoldHeadNoteColorCount
+* HoldTopCapNoteColorCount
+* HoldBodyNoteColorCount
+* HoldBottomCapNoteColorCount
+* HoldTailNoteColorCount
+
+### `###NoteColorType`
+Here we got 3 options to define how the colours will display, The 3 options are
+* Denominator < Colour by note type.
+* Progress < Colour by progress.
+* ProgressAlternate < Colour by progress, except the frame boundaries are slightly later.
+So if we just want it the original mode we set it for example `TapNoteNoteColorType=Denominator`
+
+Versions:
+* TapNoteNoteColorType
+* TapMineNoteColorType
+* TapLiftNoteColorType
+* TapFakeNoteColorType
+* HoldHeadNoteColorType
+* HoldTopCapNoteColorType
+* HoldBodyNoteColorType
+* HoldBottomCapNoteColorType
+* HoldTailNoteColorType
+
+### UseStretchHolds
+StretchHolds are a feature that will stretch the HoldBody across the lenght of the hold.
+We do this so we can have nice gradient holds from 1 colour to the other, If it is set to 0, it will use the normal repeating hold image instead of stretching it.
+
+### UseShrinkHolds
+ShrinkHilds work together with StretchHolds, And make the hold shrink when the Head goes closer to the Tail.
+
+### StartDrawingHoldBodyOffsetFromHead
+Set the offset of the top of the body, We do this if we got a TopCap thats higher than 32px, If its exactly 32px you'd prob want to set it to 0.
+
+### StopDrawingHoldBodyOffsetFromTail
+Set the offset of the botton of the body, Its the same as above but for the BottomCap, Most Dance Noteskins have a 64x64px BottomCap, So its set to `StopDrawingHoldBodyOffsetFromTail=-32` Which will move the body up by 32px, So its not too long.
+
+### HoldLetGoGrayPercent
+The percentage at which the hold diffuses, It's from 1 to 0, 1 Being totally dark.
+
